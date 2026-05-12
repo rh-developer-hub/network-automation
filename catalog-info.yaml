@@ -1,0 +1,20 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: project.playbooks
+  description: Network Automation Playbook
+  tags:
+    - ansible
+    - playbook
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: rh-developer-hub/network-automation
+  links:
+    - url: https://devspaces.apps.sno.int.apac-tech-lab.net/#https://github.com/rh-developer-hub/network-automation
+      title: Open Ansible project in OpenShift Dev Spaces
+      icon: web
+spec:
+  type: playbook-project
+  lifecycle: production
+  owner: group:default/default
